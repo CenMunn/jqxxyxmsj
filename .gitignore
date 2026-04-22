@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+
+# Large datasets (keep structure, skip heavy files)
+data/mnist/mnist_split/
+data/mnist/mnist_split.zip
+data/cifar10/cifar10_images/
+data/cifar10/cifar10_images.zip
+
+# Trained model artifacts
+models/*.pkl
+
+# OS/editor
+.DS_Store
+Thumbs.db

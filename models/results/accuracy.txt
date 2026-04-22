@@ -1,0 +1,10 @@
+svm-titanic ACC=0.7939, model=svm_titanic_20260422.pkl
+knn-titanic ACC=0.7099, model=knn_titanic_20260422.pkl
+linear-house RMSE=18157.1439, R2=0.9631, model=linear_house_20260422.pkl
+linear-house RMSE=18137.5864, R2=0.9631, model=linear_house_20260422.pkl
+knn-mnist ACC=0.8100, model=knn_mnist_20260422.pkl
+svm-mnist ACC=1.0000, model=svm_mnist_20260422.pkl
+logistic-titanic ACC=0.7672, model=logistic_titanic_20260422.pkl
+knn-cifar10 ACC=0.0500, model=knn_cifar10_20260422.pkl
+knn-cifar10 ACC=0.0500, model=knn_cifar10_20260422.pkl
+knn-cifar10 ACC=0.0500, model=knn_cifar10_20260422.pkl
